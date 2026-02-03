@@ -1,0 +1,37 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+.env/
+.envrc
+
+# Testing / coverage
+.pytest_cache/
+.coverage*
+
+# Type checking
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Project outputs
+results/
+data/
+
+# Logs
+*.log
